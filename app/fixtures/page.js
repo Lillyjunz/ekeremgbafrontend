@@ -294,6 +294,47 @@ export default function FixturesPage() {
           </div>
         </div>
 
+        {/* Schedule download */}
+        <div
+          className="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 p-3 mb-4 bg-white shadow-sm"
+          style={{ borderRadius: "15px", border: "2px solid #f2f2f2" }}
+        >
+          <div>
+            <h6 className="fw-bold mb-1">
+              <i className="bi bi-file-earmark-pdf-fill text-danger me-2"></i>
+              Competition Schedule
+            </h6>
+            <small className="text-muted">
+              Download the full list of competing schools and the competition
+              days.
+            </small>
+          </div>
+
+          <div className="d-flex gap-2">
+            <a
+              href="/downloads/usoro.pdf"
+              download
+              className="btn btn-sm text-white"
+              style={{
+                background: "linear-gradient(to right, #b30000, #660000)",
+                borderRadius: "20px",
+              }}
+            >
+              <i className="bi bi-download me-1"></i>
+              Download PDF
+            </a>
+            <a
+              href="/downloads/usoro.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-sm btn-outline-danger"
+              style={{ borderRadius: "20px" }}
+            >
+              View
+            </a>
+          </div>
+        </div>
+
         {loading ? (
           <div className="text-center py-5">
             <div className="spinner-border text-danger" />
